@@ -1,10 +1,10 @@
 # 小满 · XiaoMan
 
-A tiny thing that lives in a corner of your macOS desktop, and writes down what you did today.
+A tiny thing that lives in a corner of your desktop, and writes down what you did today. macOS and Windows.
 
 桌面角落里的一个小东西，它把你不在的时候发生的事，写成日记等你回来读。
 
-**1.8 MB · ~78 MB RAM · Universal (Apple Silicon + Intel) · macOS 13+**
+**macOS 1.8 MB / Windows 1.2 MB · ~80 MB RAM · 双端都是原生实现，不是套壳 · macOS 13+ · Windows 10/11**
 
 ![桌面上的小满](screenshots/01-desktop.png)
 
@@ -12,14 +12,22 @@ A tiny thing that lives in a corner of your macOS desktop, and writes down what 
 
 ## 下载 / Download
 
-去 **[Releases](../../releases/latest)** 下载 `小满-1.0-macOS-universal.dmg`。
+去 **[Releases](../../releases/latest)** 拿，按系统选一个：
 
-> **这一版是 ad-hoc 签名，没有 Apple 公证，第一次打开会被 Gatekeeper 拦。**
-> 系统设置 → 隐私与安全性 → 在"安全性"里点 **仍要打开**。
-> 或者用终端：`xattr -dr com.apple.quarantine /Applications/小满.app`
+| 系统 | 文件 | 大小 |
+|---|---|---|
+| macOS 13+（Apple Silicon / Intel 通用） | `小满-1.0-macOS-universal.dmg` | 1.3 MB |
+| Windows 10 / 11 64 位 | `小满-1.0-Windows-x64.zip` | 0.5 MB |
+
+> **两个包都没买代码签名证书，第一次打开系统会拦一下。拦的是证书，不是病毒。**
 >
-> **This build is ad-hoc signed and not notarized.** Open `System Settings → Privacy & Security`
-> and click **Open Anyway**. Gatekeeper is objecting to a missing $99 certificate, not to malware.
+> **macOS**：ad-hoc 签名、未公证。系统设置 → 隐私与安全性 → 在"安全性"里点 **仍要打开**；
+> 或用终端 `xattr -dr com.apple.quarantine /Applications/小满.app`。
+>
+> **Windows**：解压后双击 `XiaoMan.exe`，SmartScreen 弹"Windows 已保护你的电脑"，
+> 点「更多信息」→「仍要运行」。不要直接在压缩包里双击——那会解到临时目录。
+>
+> 两个包里的 `先读我.txt` 写的是同一件事：它会动哪些文件、它不联网、怎么卸掉。
 
 ---
 
