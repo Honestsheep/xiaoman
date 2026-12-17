@@ -1,0 +1,35 @@
+小满 · 使用许可 (XiaoMan License)
+=====================================
+
+1. 你获得的是软件使用许可，不是著作权转让。
+   许可授予你在自己拥有或控制的 Mac / Windows 电脑上安装并使用小满。
+
+2. 一个人买一份，可以装在自己的所有电脑上。
+   团队或公司批量使用，请按人数购买。
+
+3. 你可以：
+   - 自用；
+   - 修改自己的皮肤文件，并把皮肤分享给别人；
+   - 录制视频、截图，并发布到任何平台；
+   - 阅读、修改源码用于自己学习（源码公开仅为可审计，不代表放弃著作权）。
+
+4. 你不可以：
+   - 转售、出租本软件；
+   - 把安装包重新分发到其他下载站或网盘；
+   - 改名后作为自己的产品发布；
+   - 反编译后闭源再分发。
+
+5. 本软件不联网、不采集上传任何数据。所有数据保存在本机。
+   卸载后可手动删除 ~/Documents/小满/ 与 ~/Library/Application Support/小满/。
+
+6. 软件按"现状"提供，不做无中断或无错误保证。
+
+---
+XiaoMan License (English summary)
+
+Personal-use license, not a copyright transfer. Install on every machine you own.
+You may modify and share skin files, record videos and screenshots, and read the
+source for your own learning. You may not resell, redistribute the installer on
+other download sites, rebrand it as your own product, or redistribute a closed
+fork. The app makes no network requests and stores everything locally.
+Provided "as is", without warranty.

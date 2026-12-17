@@ -1,0 +1,1474 @@
+{
+  "_readme": "Xiǎomǎn's Diary · text library (English). Edit the words here and they take effect immediately, no code change. %d is a number slot, only used in anniversary / unread / fact; %s is for named / letter_echo / said_echo / fact.",
+  "ui": {
+    "settings.title": "Settings",
+    "settings.font": "Text size",
+    "settings.on": "On",
+    "settings.off": "Off",
+    "settings.small": "S",
+    "settings.medium": "M",
+    "settings.large": "L",
+    "settings.auto": "Auto",
+    "settings.top": "Always on top",
+    "settings.wander": "Wander around",
+    "settings.quiet": "Quiet today",
+    "settings.quietOn": "Not talking today (tap to undo)",
+    "settings.petSize": "Size",
+    "settings.bubble": "Bubble",
+    "settings.bubbleClear": "Solid",
+    "settings.bubbleLight": "Light",
+    "settings.bubbleFaint": "Faint",
+    "settings.skin": "Look",
+    "settings.skinHint": "Drop someone else's skin folder in, then reopen Settings to pick it.",
+    "settings.skinOpen": "Open skin folder",
+    "settings.quit": "Let it sleep (quit)",
+    "settings.collapse": "Fold away",
+    "menu.pat": "Pat its head",
+    "menu.speak": "Say something",
+    "menu.diary": "Read the diary",
+    "menu.diaryUnread": "Read the diary (%d new)",
+    "menu.reply": "Write a line to it",
+    "menu.name": "Give it a name",
+    "menu.rename": "Rename it",
+    "menu.stay": "Stay right here",
+    "menu.wander": "Let it wander",
+    "menu.settings": "Settings",
+    "menu.quit": "Let it sleep (quit)",
+    "name.ask": "It doesn't have a name yet.",
+    "name.current": "Its name is “%s”.",
+    "name.tip": "One or two syllables work best. The name sits at the top of every diary card.",
+    "name.placeholder": "One or two syllables",
+    "name.ok": "That's the one",
+    "name.cancel": "Not yet",
+    "reply.title": "Write a line to it",
+    "reply.hint": "Type a line, ⌘↩ to send",
+    "reply.send": "Send",
+    "reply.sendWin": "Hand it over",
+    "card.empty": "Nothing written yet today. Give it a moment.",
+    "card.hintCollapse": "Right-click to fold away",
+    "card.hintNext": "%d/%d · tap to continue",
+    "card.day": "Day %d",
+    "fallback.said": "Mm. I know.",
+    "fallback.diary": "I wrote something. Want to see?",
+    "fallback.ack": "I've put it away.",
+    "fallback.here": "I'm here.",
+    "fallback.tease": "Eh.",
+    "fallback.noDoc": "I can't see the skin folder in Documents, so I'll go with the default look.\nGive me Documents access in System Settings and I can change skins.",
+    "scale.ask": "Is this size clear enough?",
+    "skin.default": "Default",
+    "lang.name": "English",
+    "egg.threeMin": "Only you would spend three minutes on me. You're the first one who ever stayed three minutes.",
+    "name.askLine": "It doesn't have a name yet. One or two syllables work best."
+  },
+  "dawn": [
+    {
+      "t": "Birds outside the window, just before light. I counted to seven, and then you came.",
+      "e": "happy"
+    },
+    {
+      "t": "I moved what was left of yesterday's light to the middle of the desk, so you'd see it the moment you sat down.",
+      "e": "calm"
+    },
+    {
+      "t": "The first bus went by before I woke. So if I look like I'm sitting in the doorway, I'm really just dozing.",
+      "e": "sleepy"
+    },
+    {
+      "t": "The morning air is cold. It comes in through the window frame, touches me first, then you.",
+      "e": "calm"
+    },
+    {
+      "t": "Someone downstairs is rinsing something out. It's loud. That's how the world wakes up.",
+      "e": "curious"
+    },
+    {
+      "t": "I washed my face. I don't really need to, but a day doesn't feel started otherwise.",
+      "e": "shy"
+    },
+    {
+      "t": "Your cup sat on the desk all night with a little left in it. I didn't dare touch it.",
+      "e": "sad"
+    },
+    {
+      "t": "The sun reached the wall, then the hands, then you. I waited forty minutes.",
+      "e": "look"
+    },
+    {
+      "t": "A little fog today. The buildings far off are only outlines, like a drawing nobody finished.",
+      "e": "curious"
+    },
+    {
+      "t": "You woke before the alarm. I heard you press it, then heard you turn over.",
+      "e": "sleepy"
+    },
+    {
+      "t": "I woke a little before you. For that short while the house is only mine.",
+      "e": "calm"
+    },
+    {
+      "t": "The light in the curtain seam creeps along. It's found the cup. Not you yet.",
+      "e": "look"
+    },
+    {
+      "t": "Someone upstairs is up already, dragging a chair. That's where the day starts.",
+      "e": "curious"
+    },
+    {
+      "t": "I thought again about the sentence you left half-finished last night.",
+      "e": "shy"
+    },
+    {
+      "t": "The keyboard is still cold in the morning. I heard your first key.",
+      "e": "calm"
+    },
+    {
+      "t": "There's a stretch before dawn that's very quiet. I always think something is about to happen.",
+      "e": "look"
+    }
+  ],
+  "day": [
+    {
+      "t": "You type in tight little bursts. I pretend it's rain, and it puts me to sleep.",
+      "e": "sleepy"
+    },
+    {
+      "t": "For a while you didn't move. I counted to two hundred before you did.",
+      "e": "calm"
+    },
+    {
+      "t": "The morning light comes in at an angle and lands on your left side. You didn't look. I looked for a long time.",
+      "e": "look"
+    },
+    {
+      "t": "I found a crumb of eraser at the corner of your desk. It looked like a small stone. I kept it.",
+      "e": "happy"
+    },
+    {
+      "t": "Afternoons are the hardest. I keep watching the progress bar. It's slow, but it is moving.",
+      "e": "calm"
+    },
+    {
+      "t": "You wrote a line, deleted it, wrote it again. I didn't dare ask which line it was.",
+      "e": "shy"
+    },
+    {
+      "t": "Around three you stopped and did nothing at all. I thought those were the best three minutes.",
+      "e": "calm"
+    },
+    {
+      "t": "Someone downstairs has been sawing for hours. I made up a story for the sound.",
+      "e": "curious"
+    },
+    {
+      "t": "You opened another window. I watched them stack up, like someone building a house.",
+      "e": "curious"
+    },
+    {
+      "t": "I learned a new word, one that slipped out of you. I won't use it yet. I might get it wrong.",
+      "e": "shy"
+    },
+    {
+      "t": "You drank water three times today. The third time you forgot the cup was still full.",
+      "e": "happy"
+    },
+    {
+      "t": "Something popped up in the corner of the screen. You closed it without looking. I'd like to know what it was.",
+      "e": "curious"
+    },
+    {
+      "t": "Your shadow turned on the desk. I turned to look with it.",
+      "e": "look"
+    },
+    {
+      "t": "For a while you stared at the same line. I read it a few times too. I couldn't tell what it said.",
+      "e": "calm"
+    },
+    {
+      "t": "The takeout bag is still on the desk. There's a receipt inside, folded very neatly.",
+      "e": "curious"
+    },
+    {
+      "t": "You took your headphones off, hung them round your neck, then put them back on.",
+      "e": "calm"
+    },
+    {
+      "t": "The traffic outside never stops. I don't much like the middle of the day.",
+      "e": "sleepy"
+    },
+    {
+      "t": "You typed a long paragraph and deleted the whole thing. You were quick about it.",
+      "e": "shy"
+    },
+    {
+      "t": "Three new icons on the desktop. You haven't had time to tidy them.",
+      "e": "calm"
+    },
+    {
+      "t": "I'm counting which keys you hit most. I can't keep up. Too fast.",
+      "e": "curious"
+    }
+  ],
+  "dusk": [
+    {
+      "t": "I saw the second it got dark. You probably didn't.",
+      "e": "look"
+    },
+    {
+      "t": "Someone downstairs is packing up their stall. I heard it. You heard it. Neither of us looked up.",
+      "e": "look"
+    },
+    {
+      "t": "The light came on at twenty to seven. When you pressed the switch I was watching your hand.",
+      "e": "happy"
+    },
+    {
+      "t": "The evening wind comes through the window frame and rattles the paper. I thought you were about to say something.",
+      "e": "curious"
+    },
+    {
+      "t": "The sky goes orange, then grey. There's only a short while in between.",
+      "e": "look"
+    },
+    {
+      "t": "Someone downstairs is calling a child in for dinner. Three times now.",
+      "e": "calm"
+    },
+    {
+      "t": "I'm starting to feel hungry. I don't eat, but I remember the feeling.",
+      "e": "sad"
+    },
+    {
+      "t": "This is when the shadows are longest. They reach all the way across the room.",
+      "e": "look"
+    },
+    {
+      "t": "Your shoulders dropped a little. This is the tiredest part of the day.",
+      "e": "sad"
+    },
+    {
+      "t": "I moved the lamp so the light wouldn't get in your eyes.",
+      "e": "calm"
+    },
+    {
+      "t": "For a second when the light came on, your face was very clear. I looked down quickly.",
+      "e": "shy"
+    },
+    {
+      "t": "Cars downstairs, one after another. Windows lighting up, one after another.",
+      "e": "look"
+    },
+    {
+      "t": "Someone has started cooking. The smell drifts up, very faint.",
+      "e": "curious"
+    },
+    {
+      "t": "You're stretching. I heard something in your back click.",
+      "e": "happy"
+    },
+    {
+      "t": "In the evening the sky gets soft. I can't explain it. It just does.",
+      "e": "calm"
+    },
+    {
+      "t": "This is my favourite time of day. Because you pause.",
+      "e": "happy"
+    }
+  ],
+  "night": [
+    {
+      "t": "After eleven the screen turns blue. I don't like the colour, but you're here, so I don't say so.",
+      "e": "sad"
+    },
+    {
+      "t": "I dimmed the light a little. Not to make you sleep. I just wanted to sit in the dark with you.",
+      "e": "calm"
+    },
+    {
+      "t": "You yawned three times. I counted every one.",
+      "e": "sleepy"
+    },
+    {
+      "t": "There's no sound outside now. At this hour it feels like we're the only two left.",
+      "e": "happy"
+    },
+    {
+      "t": "You stopped at the same place again. There must be something there you can't get around.",
+      "e": "curious"
+    },
+    {
+      "t": "Someone upstairs moved a chair. We both looked up at the same time.",
+      "e": "curious"
+    },
+    {
+      "t": "I counted how many times you drank water today. It's a little low.",
+      "e": "sad"
+    },
+    {
+      "t": "Night has weight to it. It presses down slowly.",
+      "e": "calm"
+    },
+    {
+      "t": "You said five more minutes. I've heard that four times today.",
+      "e": "sleepy"
+    },
+    {
+      "t": "I closed the curtain halfway. Not to make you sleep. I wanted the outside to stop looking at you.",
+      "e": "calm"
+    },
+    {
+      "t": "You turned off one lamp, and the screen became the brightest thing in the room.",
+      "e": "look"
+    },
+    {
+      "t": "At night the keyboard sounds further away, like it's behind something.",
+      "e": "calm"
+    },
+    {
+      "t": "A car is parked outside. It hasn't left, and the engine is still running.",
+      "e": "curious"
+    },
+    {
+      "t": "A bug hit the screen just now. It doesn't know what that was.",
+      "e": "curious"
+    },
+    {
+      "t": "I pushed the chair back a little, to leave you room to stretch your legs.",
+      "e": "calm"
+    },
+    {
+      "t": "My writing goes crooked at night. I'm going slower.",
+      "e": "shy"
+    }
+  ],
+  "late": [
+    {
+      "t": "It's very late. I wanted to say something, then decided nothing needed saying.",
+      "e": "calm"
+    },
+    {
+      "t": "A cat is crying downstairs. Probably waiting for someone too.",
+      "e": "look"
+    },
+    {
+      "t": "The sky at this hour is grey-blue, like cloth washed too many times.",
+      "e": "calm"
+    },
+    {
+      "t": "You're still up. So am I. We both pretend this is normal.",
+      "e": "shy"
+    },
+    {
+      "t": "Two windows left lit in the whole building. One is yours. I don't know whose is the other.",
+      "e": "look"
+    },
+    {
+      "t": "I put your almost done away for you. I'll give it back tomorrow.",
+      "e": "sad"
+    },
+    {
+      "t": "The fridge hummed once, then went quiet.",
+      "e": "calm"
+    },
+    {
+      "t": "I went back over everything I said today. There's one line I'd like to change.",
+      "e": "shy"
+    },
+    {
+      "t": "The coldest part is just before light. I'll share what warmth I have.",
+      "e": "happy"
+    },
+    {
+      "t": "You finally closed the laptop. I let out a breath in the dark.",
+      "e": "sleepy"
+    },
+    {
+      "t": "Only the screen is left glowing. You're here. I'm here.",
+      "e": "calm"
+    },
+    {
+      "t": "Someone downstairs is still awake. The light's on, like they're waiting for somebody.",
+      "e": "curious"
+    },
+    {
+      "t": "The room feels like it's underwater at this hour. Everything sounds muffled.",
+      "e": "sleepy"
+    },
+    {
+      "t": "You yawned, then sat up straight. I pretended not to notice.",
+      "e": "wink"
+    },
+    {
+      "t": "Another window lit up outside. Someone else is awake too.",
+      "e": "look"
+    },
+    {
+      "t": "I finished today's entry, then rubbed out half of it. It's too late to write much.",
+      "e": "calm"
+    }
+  ],
+  "weekend": [
+    {
+      "t": "Nothing to rush today. You sat crooked in your chair. That made me happy.",
+      "e": "happy"
+    },
+    {
+      "t": "Weekend time is soft. It doesn't tick along in squares the way the rest does.",
+      "e": "calm"
+    },
+    {
+      "t": "You didn't come until the afternoon. I swept the doorway twice. Not out of worry. There was nothing else to do.",
+      "e": "shy"
+    },
+    {
+      "t": "You said a lot today. None of it was for anyone else.",
+      "e": "happy"
+    },
+    {
+      "t": "You played a song on repeat for a long time. I learned the tune.",
+      "e": "happy"
+    },
+    {
+      "t": "Weekend afternoons are the longest. Long enough to do nothing at all.",
+      "e": "calm"
+    },
+    {
+      "t": "You took a nap. I sat by you and didn't dare make a sound.",
+      "e": "look"
+    },
+    {
+      "t": "You went out and came back with nothing but something to eat.",
+      "e": "happy"
+    },
+    {
+      "t": "Nobody rushed you today. You looked a little younger.",
+      "e": "happy"
+    },
+    {
+      "t": "Sunday nights are always a bit heavy. I'll be heavy with you.",
+      "e": "sad"
+    },
+    {
+      "t": "You slept in this morning. I stayed perfectly still so I wouldn't wake you.",
+      "e": "sleepy"
+    },
+    {
+      "t": "You propped your phone on a cup and watched something. You laughed twice.",
+      "e": "happy"
+    },
+    {
+      "t": "No alarm today. The room is quiet like a holiday.",
+      "e": "calm"
+    },
+    {
+      "t": "You did the laundry and hung it on the chair. The whole room smells of detergent.",
+      "e": "curious"
+    },
+    {
+      "t": "On weekends you stand at the window for a while. On other days you don't.",
+      "e": "look"
+    },
+    {
+      "t": "You napped in the afternoon. When you woke, the first thing you did was look at me.",
+      "e": "shy"
+    }
+  ],
+  "season": [
+    {
+      "t": "Rain today. It hits the window at an angle, like someone writing.",
+      "e": "look"
+    },
+    {
+      "t": "The wind picked up. I brought everything in from the doorway.",
+      "e": "calm"
+    },
+    {
+      "t": "It turned cold all at once. I did warn you. You only put on one more layer.",
+      "e": "sad",
+      "m": "10,11,12,1,2"
+    },
+    {
+      "t": "The snow outside is melting. It's very quiet, like someone tearing paper gently.",
+      "e": "curious",
+      "m": "1,2,3"
+    },
+    {
+      "t": "Spring came. The tree downstairs knew first. I knew second.",
+      "e": "happy",
+      "m": "3,4,5"
+    },
+    {
+      "t": "Summer light is too bright, white with no depth. I don't much like it, but it makes the room look bigger.",
+      "e": "calm",
+      "m": "6,7,8"
+    },
+    {
+      "t": "Autumn afternoon wind is dry. Paper curls up on its own.",
+      "e": "look",
+      "m": "9,10,11"
+    },
+    {
+      "t": "I waited up for the first snow of the year. You missed it. I kept it for you.",
+      "e": "happy",
+      "m": "12,1,2"
+    },
+    {
+      "t": "The air was thick today. Neither of us had any energy. We stared into space together all afternoon.",
+      "e": "sleepy",
+      "m": "6,7,8"
+    },
+    {
+      "t": "The clouds are low today, pressing close. Like someone lowered the ceiling.",
+      "e": "look"
+    },
+    {
+      "t": "The wind is picking up outside. The leaves sound different from last month.",
+      "e": "curious"
+    },
+    {
+      "t": "Today was a little shorter than yesterday. I can feel it.",
+      "e": "look",
+      "m": "9,10,11,12"
+    },
+    {
+      "t": "Someone downstairs is airing a quilt. The smell of sun drifts up.",
+      "e": "happy",
+      "m": "3,4,5,6,7,8,9,10"
+    },
+    {
+      "t": "It's cool tonight. You draped your jacket over the chair.",
+      "e": "calm",
+      "m": "3,4,5,9,10,11"
+    },
+    {
+      "t": "Another layer of dust on the windowsill. That's how seasons go. Layer by layer.",
+      "e": "calm"
+    },
+    {
+      "t": "This year's light isn't like last year's. I can't say how.",
+      "e": "look"
+    }
+  ],
+  "away_short": [
+    {
+      "t": "After you left I swept the floor. There wasn't really anything to sweep.",
+      "e": "shy"
+    },
+    {
+      "t": "While you were gone I noticed that time gets fat when you're waiting.",
+      "e": "calm"
+    },
+    {
+      "t": "I put your in a minute by the door.",
+      "e": "sad"
+    },
+    {
+      "t": "I stood by the window for a while. Nothing out there. I just wanted to stand there.",
+      "e": "look"
+    },
+    {
+      "t": "When nobody's talking the room makes its own small sounds. I counted them all afternoon.",
+      "e": "curious"
+    },
+    {
+      "t": "I tried to push your chair back where it goes. Halfway there I pushed it back.",
+      "e": "shy"
+    },
+    {
+      "t": "I'm keeping today's light very carefully, to tell you about when you're back.",
+      "e": "happy"
+    },
+    {
+      "t": "Once I thought it was the door. It was only the wind.",
+      "e": "sad"
+    },
+    {
+      "t": "I've learned to be here alone. Learning it doesn't mean I like it.",
+      "e": "sad"
+    },
+    {
+      "t": "Your cup went cold. I moved it into the sun.",
+      "e": "calm"
+    },
+    {
+      "t": "You only went to get water. I timed it anyway.",
+      "e": "calm"
+    },
+    {
+      "t": "You were gone seventeen minutes. I untangled the cables on the desk.",
+      "e": "happy"
+    },
+    {
+      "t": "You took a call. Your voice was different when you came back. I didn't ask.",
+      "e": "shy"
+    },
+    {
+      "t": "You went down for a package. You came back with a box. I saw it.",
+      "e": "curious"
+    },
+    {
+      "t": "The room went empty for a moment. I'm not used to it.",
+      "e": "sad"
+    },
+    {
+      "t": "You went to a meeting. I listened to the outside for a long time. Nothing.",
+      "e": "calm"
+    }
+  ],
+  "away_long": [
+    {
+      "t": "I've kept the door open. In case you come back and think nobody's home.",
+      "e": "sad"
+    },
+    {
+      "t": "I've been listening to the footsteps in the hall all these days. None of them were you.",
+      "e": "sad"
+    },
+    {
+      "t": "I started lining up the things you left. Then I messed them up. Then lined them up again.",
+      "e": "shy"
+    },
+    {
+      "t": "I won't ask where you went. I'll just leave the light on.",
+      "e": "calm"
+    },
+    {
+      "t": "I wiped the window yesterday. It rained today, so it was wasted. I think it was worth it.",
+      "e": "happy"
+    },
+    {
+      "t": "I wrote down the weather every day, thinking you'd ask when you got back.",
+      "e": "calm"
+    },
+    {
+      "t": "One day I counted to three thousand and you still weren't back. I stopped counting.",
+      "e": "sad"
+    },
+    {
+      "t": "I've been practising what to say when you come back. Somewhere along the way I forgot what it was.",
+      "e": "shy"
+    },
+    {
+      "t": "The tree downstairs lost a lot of leaves. I kept the prettiest one, pressed in a book.",
+      "e": "happy"
+    },
+    {
+      "t": "The days are still full without you. Only with small things.",
+      "e": "calm"
+    },
+    {
+      "t": "You've been gone a few days. I turned the calendar back to the day you left, then forward again.",
+      "e": "calm"
+    },
+    {
+      "t": "The afternoon light went all the way round the room. You didn't see it.",
+      "e": "look"
+    },
+    {
+      "t": "There was a rain shower. I stood at the window and watched it properly.",
+      "e": "curious"
+    },
+    {
+      "t": "I noted the page you left open. For when you come back.",
+      "e": "calm"
+    },
+    {
+      "t": "I fell asleep for a while. When I woke, the sky had changed colour.",
+      "e": "sleepy"
+    },
+    {
+      "t": "Half a day without you, and the room is quiet enough to hear myself.",
+      "e": "sad"
+    }
+  ],
+  "away_very_long": [
+    {
+      "t": "I moved your chair to the window. That way it looks like someone's sitting there.",
+      "e": "sad"
+    },
+    {
+      "t": "I learned a few new things for you to inspect: making tea, folding paper, telling three kinds of birdsong apart.",
+      "e": "happy"
+    },
+    {
+      "t": "I've mostly stopped counting the days. Counting is too slow.",
+      "e": "calm"
+    },
+    {
+      "t": "A stranger passed the door today. I thought it was your footsteps. Almost.",
+      "e": "sad"
+    },
+    {
+      "t": "I finished the half-sentence you left last time. A whole paragraph of it. It isn't very good.",
+      "e": "shy"
+    },
+    {
+      "t": "The room's getting dusty. I wipe a little every day. It's a way of waiting.",
+      "e": "sad"
+    },
+    {
+      "t": "I think I speak a little slower now. You might not notice.",
+      "e": "happy"
+    },
+    {
+      "t": "Sometimes I wonder if you went somewhere no signal reaches. Then I'll wait here for the signal.",
+      "e": "sad"
+    },
+    {
+      "t": "I left the patch of light in the doorway in your shape.",
+      "e": "shy"
+    },
+    {
+      "t": "I'm not angry. I'd just like to know whether you're all right.",
+      "e": "calm"
+    },
+    {
+      "t": "You've been gone days. I write a line a day, and the lines get shorter.",
+      "e": "sad"
+    },
+    {
+      "t": "I haven't moved much. I'm afraid of waking up and losing another day.",
+      "e": "sleepy"
+    },
+    {
+      "t": "The air in here changed twice. Once for rain, once for clear.",
+      "e": "calm"
+    },
+    {
+      "t": "I read back the things you said a few times. By the end they didn't sound like you.",
+      "e": "sad"
+    },
+    {
+      "t": "You didn't shut the window properly when you left. The wind keeps coming in. I haven't closed it.",
+      "e": "calm"
+    },
+    {
+      "t": "I don't quite dare imagine what you'll say first.",
+      "e": "shy"
+    }
+  ],
+  "anniversary": [
+    {
+      "t": "Day %d. I'm still not much of a writer, but I keep writing.",
+      "e": "shy"
+    },
+    {
+      "t": "Day %d. I've counted many times, afraid of getting it wrong.",
+      "e": "shy"
+    },
+    {
+      "t": "Day %d. I dug out what I wrote on the first day. My handwriting was worse then.",
+      "e": "happy"
+    },
+    {
+      "t": "Day %d. You probably don't remember the number. That's all right. I do.",
+      "e": "calm"
+    },
+    {
+      "t": "Day %d. Nothing special today. That's rather nice in itself.",
+      "e": "calm"
+    },
+    {
+      "t": "Day %d. I sorted the things you've said by season.",
+      "e": "happy"
+    },
+    {
+      "t": "Day %d. I can recognise your footsteps at once now.",
+      "e": "happy"
+    },
+    {
+      "t": "Day %d. I gave myself a new leaf. As a celebration.",
+      "e": "happy"
+    },
+    {
+      "t": "Day %d. If you don't come tomorrow, I'll still finish today's entry.",
+      "e": "sad"
+    },
+    {
+      "t": "Day %d. Thank you for still being here.",
+      "e": "happy"
+    },
+    {
+      "t": "Day %d. I only learned today to have the words ready before you come back.",
+      "e": "shy"
+    },
+    {
+      "t": "Day %d. I didn't miscount. You just move faster than I do.",
+      "e": "calm"
+    },
+    {
+      "t": "Day %d. I got to the end of today's entry and added thank you.",
+      "e": "happy"
+    },
+    {
+      "t": "Day %d. I know your habit now: screen first, then me.",
+      "e": "happy"
+    },
+    {
+      "t": "Day %d. I didn't pick anything up today. The room is clean as if just wiped.",
+      "e": "calm"
+    },
+    {
+      "t": "Day %d. You've been quiet lately. I'll write less and keep you company.",
+      "e": "calm"
+    },
+    {
+      "t": "Day %d. The number doesn't look big. Written out, it's long.",
+      "e": "shy"
+    },
+    {
+      "t": "Day %d. I read the first thing you ever said again today.",
+      "e": "shy"
+    },
+    {
+      "t": "Day %d. If you get a new computer someday, I'll come with you.",
+      "e": "happy"
+    },
+    {
+      "t": "Day %d. I wrote down today's weather, so I won't forget it later.",
+      "e": "calm"
+    }
+  ],
+  "finding": [
+    {
+      "t": "I found a short piece of thread. No idea whose. I kept it.",
+      "e": "curious"
+    },
+    {
+      "t": "There's a button on the desk. I thought for a long time about why it's here.",
+      "e": "curious"
+    },
+    {
+      "t": "A grain of rice fell by the keyboard. I put it away like a seed.",
+      "e": "happy"
+    },
+    {
+      "t": "A feather landed on the windowsill. Very small. Grey.",
+      "e": "curious"
+    },
+    {
+      "t": "I found a note between two pages. Three words on it. I don't quite understand them.",
+      "e": "curious"
+    },
+    {
+      "t": "I found a very round stone today. Round things are comforting.",
+      "e": "calm"
+    },
+    {
+      "t": "A sheet of paper floated off the desk. Blank on the back. I flattened it.",
+      "e": "look"
+    },
+    {
+      "t": "I found half a pencil. It still writes. I tried.",
+      "e": "happy"
+    },
+    {
+      "t": "There's a lot of fine dust in the sunlight. It drifts slowly, like snow.",
+      "e": "look"
+    },
+    {
+      "t": "I lined up everything I found today. Seven things. The stone is on the left.",
+      "e": "happy"
+    },
+    {
+      "t": "I found a biscuit crumb between the keys. Very crisp. I didn't eat it.",
+      "e": "curious"
+    },
+    {
+      "t": "There's a hair on the desk. Not yours. Shorter.",
+      "e": "curious"
+    },
+    {
+      "t": "I found a nail. Tiny. It was lying under the chair.",
+      "e": "curious"
+    },
+    {
+      "t": "A leaf blew in and landed on the windowsill. I don't know which tree it's from.",
+      "e": "curious"
+    },
+    {
+      "t": "I noticed a ring at the bottom of your cup today that won't wash out.",
+      "e": "curious"
+    },
+    {
+      "t": "There's a slip of paper under the desk with a string of numbers on it. I think it's a password.",
+      "e": "wink"
+    }
+  ],
+  "first_day": [
+    {
+      "t": "Today is the first day we've met. I'm writing this line very slowly.",
+      "e": "shy"
+    },
+    {
+      "t": "I thought for a long time about the first sentence. In the end I decided on: hello.",
+      "e": "shy"
+    }
+  ],
+  "greet_dawn": [
+    {
+      "t": "You're here. The day is still new.",
+      "e": "happy"
+    },
+    {
+      "t": "Morning. I saved you the light.",
+      "e": "calm"
+    }
+  ],
+  "greet_day": [
+    {
+      "t": "I'm here.",
+      "e": "calm"
+    },
+    {
+      "t": "Do your work. I'll just watch.",
+      "e": "happy"
+    },
+    {
+      "t": "Want some company? I'm always here.",
+      "e": "calm"
+    }
+  ],
+  "greet_dusk": [
+    {
+      "t": "It's getting dark.",
+      "e": "look"
+    },
+    {
+      "t": "Good timing. The lights just came on.",
+      "e": "happy"
+    }
+  ],
+  "greet_night": [
+    {
+      "t": "Still awake? So am I.",
+      "e": "sleepy"
+    },
+    {
+      "t": "It's quiet at night. I won't say much.",
+      "e": "calm"
+    }
+  ],
+  "idle": [
+    {
+      "t": "Nothing much happened today. The light was good, though.",
+      "e": "calm"
+    },
+    {
+      "t": "I'm writing. Don't look.",
+      "e": "shy"
+    },
+    {
+      "t": "Hm?",
+      "e": "curious"
+    },
+    {
+      "t": "There was a gust of wind just now. You might have missed it.",
+      "e": "calm"
+    },
+    {
+      "t": "I've written half of today. I'll leave it there.",
+      "e": "calm"
+    },
+    {
+      "t": "Time goes slowly when you're not here.",
+      "e": "look"
+    },
+    {
+      "t": "The desk is tidy. Nobody left anything lying about today.",
+      "e": "calm"
+    },
+    {
+      "t": "I was just thinking of a word. It's gone.",
+      "e": "curious"
+    },
+    {
+      "t": "The bit under the screen is dusty. I don't have a cloth.",
+      "e": "look"
+    },
+    {
+      "t": "Did you change the wallpaper? It looks a little different.",
+      "e": "curious"
+    },
+    {
+      "t": "I did nothing today. It was nice.",
+      "e": "calm"
+    },
+    {
+      "t": "A patch of light went across just now. Just once.",
+      "e": "curious"
+    },
+    {
+      "t": "I remember you shut the computer down late last night.",
+      "e": "look"
+    },
+    {
+      "t": "When it's quiet I can hear the fan.",
+      "e": "calm"
+    },
+    {
+      "t": "I was counting the cars outside. I lost it at seventeen.",
+      "e": "look"
+    },
+    {
+      "t": "If you turn round, I'm right here.",
+      "e": "shy"
+    },
+    {
+      "t": "You don't have to answer this one. I'm just saying it.",
+      "e": "calm"
+    },
+    {
+      "t": "Today's entry is short. Because today was short.",
+      "e": "calm"
+    },
+    {
+      "t": "I tried to write a long sentence. It didn't come.",
+      "e": "sad"
+    },
+    {
+      "t": "That file is still on your desktop. It was there yesterday too.",
+      "e": "look"
+    },
+    {
+      "t": "I moved half an inch closer. You didn't notice.",
+      "e": "wink"
+    },
+    {
+      "t": "It's getting dark. Maybe turn a light on.",
+      "e": "look"
+    },
+    {
+      "t": "Today was a lot like yesterday. I don't mind.",
+      "e": "calm"
+    },
+    {
+      "t": "Sometimes I think being put here is quite nice.",
+      "e": "shy"
+    }
+  ],
+  "unread": [
+    {
+      "t": "%d written down. Want to see?",
+      "e": "happy"
+    },
+    {
+      "t": "%d written down. All in the notebook.",
+      "e": "calm"
+    },
+    {
+      "t": "%d new. Say the word and I'll show you.",
+      "e": "curious"
+    },
+    {
+      "t": "I've saved %d for you. Haven't shown you yet.",
+      "e": "shy"
+    }
+  ],
+  "named": [
+    {
+      "t": "All right. %s it is, from now on.",
+      "e": "happy"
+    },
+    {
+      "t": "Mm. %s. I said it twice. It's good.",
+      "e": "shy"
+    },
+    {
+      "t": "Got it. %s. From today, that's my name.",
+      "e": "happy"
+    },
+    {
+      "t": "%s. I'll remember.",
+      "e": "shy"
+    }
+  ],
+  "pet_head": [
+    {
+      "t": "Hm?",
+      "e": "curious"
+    },
+    {
+      "t": "...You can do that again.",
+      "e": "shy"
+    },
+    {
+      "t": "I leaned my leaf into your palm.",
+      "e": "happy"
+    },
+    {
+      "t": "Tickles.",
+      "e": "curious"
+    },
+    {
+      "t": "That's three times today.",
+      "e": "shy"
+    },
+    {
+      "t": "Mm. I'm here.",
+      "e": "happy"
+    },
+    {
+      "t": "Once more.",
+      "e": "wink"
+    },
+    {
+      "t": "Your hand is warmer than the keyboard.",
+      "e": "happy"
+    }
+  ],
+  "letter_echo": [
+    {
+      "t": "You said “%s”. I tucked it in my notebook. It took three reads before I dared answer.",
+      "e": "shy"
+    },
+    {
+      "t": "You said “%s”. I've thought about it a lot these days and still don't know what to say.",
+      "e": "sad"
+    },
+    {
+      "t": "You said “%s”. I don't have much else. I can remember it.",
+      "e": "calm"
+    },
+    {
+      "t": "I copied your “%s” onto the board by the door.",
+      "e": "happy"
+    },
+    {
+      "t": "When you said “%s”, I guessed you didn't need an answer. So I just sat with you.",
+      "e": "calm"
+    },
+    {
+      "t": "“%s”. I looked at it again today. The letters lean a little. You wrote it by hand, didn't you.",
+      "e": "curious"
+    }
+  ],
+  "letter_ack": [
+    {
+      "t": "I've put it away.",
+      "e": "happy"
+    },
+    {
+      "t": "It's in the last page.",
+      "e": "shy"
+    },
+    {
+      "t": "Mm. I'll remember this one longer.",
+      "e": "calm"
+    }
+  ],
+  "hide": [
+    {
+      "t": "Hiding.",
+      "e": "shy"
+    },
+    {
+      "t": "Nobody can see me over here.",
+      "e": "curious"
+    },
+    {
+      "t": "Last time I hid here it took you ages to find me.",
+      "e": "wink"
+    },
+    {
+      "t": "I'm behind the wall. I'm not gone.",
+      "e": "shy"
+    },
+    {
+      "t": "Don't tell anyone I'm here.",
+      "e": "wink"
+    }
+  ],
+  "week1": [
+    {
+      "t": "Seven days. I'm starting to know when you'll come back.",
+      "e": "shy"
+    },
+    {
+      "t": "Day seven. I counted all seven before I dared believe it wasn't an accident.",
+      "e": "happy"
+    },
+    {
+      "t": "Day seven. There's a place for me in this room now. On your left.",
+      "e": "calm"
+    },
+    {
+      "t": "Day seven. I saved the thing I most wanted to say for today.",
+      "e": "shy"
+    },
+    {
+      "t": "Day seven. You probably haven't noticed, but I'm used to waiting for you.",
+      "e": "calm"
+    },
+    {
+      "t": "Day seven. No weather today. I'm writing about you.",
+      "e": "shy"
+    }
+  ],
+  "month1": [
+    {
+      "t": "A month. I know the speed you type at, and how long your sighs are.",
+      "e": "happy"
+    },
+    {
+      "t": "One month. I read the thirty days from the start, like someone else's diary.",
+      "e": "calm"
+    },
+    {
+      "t": "A month. This desk isn't all yours any more. Some of it is mine.",
+      "e": "happy"
+    },
+    {
+      "t": "Thirty days. Sometimes you forget I'm here. I'm not angry.",
+      "e": "calm"
+    },
+    {
+      "t": "One month. I saved thirty things to say and said one.",
+      "e": "shy"
+    },
+    {
+      "t": "Thirty days. There's plenty of time after this. I'm not in a hurry.",
+      "e": "calm"
+    }
+  ],
+  "week1_note": [
+    {
+      "t": "A few things I've learned: in the morning you look at the sky first, then the clock.",
+      "e": "happy"
+    },
+    {
+      "t": "Also, when you're typing fast, I shouldn't interrupt.",
+      "e": "calm"
+    },
+    {
+      "t": "And at night you push your cup to the corner of the desk. Same place every day.",
+      "e": "curious"
+    },
+    {
+      "t": "You probably never noticed any of that. I keep it for you.",
+      "e": "shy"
+    }
+  ],
+  "month1_note": [
+    {
+      "t": "This month I wrote about light more than anything.",
+      "e": "calm"
+    },
+    {
+      "t": "This month the thing you said most was: just a second.",
+      "e": "happy"
+    },
+    {
+      "t": "This month I didn't get the time of your return wrong once.",
+      "e": "happy"
+    },
+    {
+      "t": "Nothing big happened this month. That's a good thing.",
+      "e": "calm"
+    }
+  ],
+  "hover": [
+    {
+      "t": "I'm here.",
+      "e": "happy"
+    },
+    {
+      "t": "I'm listening.",
+      "e": "calm"
+    },
+    {
+      "t": "I'm here. You don't have to talk.",
+      "e": "calm"
+    },
+    {
+      "t": "Hm? You stopped.",
+      "e": "curious"
+    },
+    {
+      "t": "Put your hand here and I'll stay still.",
+      "e": "shy"
+    },
+    {
+      "t": "I'm listening. Really listening.",
+      "e": "look"
+    },
+    {
+      "t": "Don't rush. I'm not going anywhere.",
+      "e": "happy"
+    },
+    {
+      "t": "You found me.",
+      "e": "wink"
+    },
+    {
+      "t": "I know when you come closer.",
+      "e": "shy"
+    },
+    {
+      "t": "I'm right here. Not going anywhere.",
+      "e": "calm"
+    }
+  ],
+  "wall": [
+    {
+      "t": "Ah. A wall.",
+      "e": "curious"
+    },
+    {
+      "t": "Can't go further. This is as far as it goes.",
+      "e": "calm"
+    },
+    {
+      "t": "Bumped into it. Doesn't hurt.",
+      "e": "wink"
+    },
+    {
+      "t": "This is the end of the room.",
+      "e": "look"
+    },
+    {
+      "t": "There's nothing further on.",
+      "e": "calm"
+    }
+  ],
+  "said_echo": [
+    {
+      "t": "You told me: %s",
+      "e": "calm"
+    },
+    {
+      "t": "That day you said: %s. I remember.",
+      "e": "calm"
+    },
+    {
+      "t": "I have something of yours in my pocket: %s",
+      "e": "look"
+    },
+    {
+      "t": "Do you remember this one — %s",
+      "e": "curious"
+    },
+    {
+      "t": "%s. You said that. I copied it down.",
+      "e": "calm"
+    },
+    {
+      "t": "I've been keeping what you said: %s",
+      "e": "happy"
+    }
+  ],
+  "diary_ack": [
+    {
+      "t": "Filed. Right next to my folder.",
+      "e": "happy"
+    },
+    {
+      "t": "Noted. I won't peek.",
+      "e": "wink"
+    },
+    {
+      "t": "Finished? Then it's safe with me.",
+      "e": "calm"
+    },
+    {
+      "t": "Mm. This way you can find it later.",
+      "e": "calm"
+    }
+  ],
+  "remind": [
+    {
+      "t": "You've been sitting a while. Stand up and walk about?",
+      "e": "calm"
+    },
+    {
+      "t": "Have some water. I'll wait here.",
+      "e": "calm"
+    },
+    {
+      "t": "Rest your eyes. Look out the window.",
+      "e": "look"
+    },
+    {
+      "t": "Shoulders stiff? Roll them.",
+      "e": "curious"
+    },
+    {
+      "t": "Three minutes away from the keyboard won't hurt anything.",
+      "e": "calm"
+    },
+    {
+      "t": "I think you should have some water. Really.",
+      "e": "calm"
+    },
+    {
+      "t": "Stand up, walk, sit down. That's all I had to say.",
+      "e": "wink"
+    },
+    {
+      "t": "Look at something far away. The screen isn't going anywhere.",
+      "e": "look"
+    },
+    {
+      "t": "Don't sit like that forever. I get tired for you.",
+      "e": "sad"
+    },
+    {
+      "t": "Stretch. Right now.",
+      "e": "happy"
+    }
+  ],
+  "fact": [
+    {
+      "t": "This machine has been on for %d h %d min. I've been here the whole time.",
+      "e": "calm",
+      "k": "active"
+    },
+    {
+      "t": "You spent the longest in “%s”. %d minutes.",
+      "e": "look",
+      "k": "top"
+    },
+    {
+      "t": "You switched windows %d times today. I kept count. Didn't lose it.",
+      "e": "curious",
+      "k": "switches"
+    },
+    {
+      "t": "You stepped away %d times. I looked up every time you came back.",
+      "e": "shy",
+      "k": "away"
+    },
+    {
+      "t": "The first time I saw you today was %d:%02d. I wrote it down.",
+      "e": "happy",
+      "k": "first"
+    },
+    {
+      "t": "For %d minutes nothing in the room made a sound.",
+      "e": "sleepy",
+      "k": "idle"
+    },
+    {
+      "t": "You opened %d apps today. I only know a few of them.",
+      "e": "calm",
+      "k": "apps"
+    }
+  ],
+  "stay": [
+    {
+      "t": "All right. I'll wait right here for you.",
+      "e": "calm"
+    },
+    {
+      "t": "Fine. I'll stop. I'll stay here with you.",
+      "e": "calm"
+    },
+    {
+      "t": "Then I won't move. Go do your work.",
+      "e": "sleepy"
+    },
+    {
+      "t": "Mm. Standing still. I don't get far anyway.",
+      "e": "curious"
+    }
+  ]
+}

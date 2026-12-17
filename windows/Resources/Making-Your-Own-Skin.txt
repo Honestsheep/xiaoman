@@ -1,0 +1,74 @@
+Making Your Own Skin — 小满的日记 (Windows)
+=============================================
+
+Skins live in Documents\小满\皮肤 (one folder per skin, each with a skin.json).
+In Settings, "Open skin folder" takes you straight there.
+
+1. Just change the colors (easiest)
+----------------------------------------
+Write a skin.json like this; every color is #RRGGBB:
+
+{
+  "name": "My Blob",
+  "body": "#f9e9d4",         main body color
+  "body_shade": "#f0d7ba",   shadow under the body
+  "body_edge": "#ddbb99",    outline and little feet
+  "leaf": "#81bc77",         the leaf
+  "leaf_dark": "#5f9c58",    the stem
+  "ink": "#342d27",          eyes and mouth
+  "cheek": "#f1c4ad",        blush
+  "cheek_alpha": 0.5         blush strength, 0 to 1
+}
+
+2. Add accessories
+----------------------------------------
+Add one line, "ears" or "hair", to skin.json:
+
+  "ears": "cat"       cat ears + a tail curling to the right + two pairs of whiskers
+                      (cat ears replace the leaf)
+  "ears": "dog"       floppy dog ears
+  "hair": "twintail"  twin tails
+  "hair": "bob"       a bob cut
+
+Their colors can be changed too:
+
+  "ear_color": "#f2b0bc"    inside of the ears
+  "hair_color": "#73c7c2"   hair color
+
+3. Use your own images (most freedom)
+----------------------------------------
+Prepare PNGs for the eight expressions in the same folder, and write:
+
+{
+  "name": "My Sticker Blob",
+  "images": {
+    "calm": "calm.png",
+    "happy": "happy.png",
+    "sleepy": "sleepy.png",
+    "shy": "shy.png",
+    "sad": "sad.png",
+    "curious": "curious.png",
+    "look": "look.png",
+    "wink": "wink.png"
+  },
+  "image_size": 220,
+  "image_shift": [0, 20]
+}
+
+Notes:
+- Those eight keys are fixed; a missing one falls back to calm.
+- image_size is how big the picture is drawn on the canvas (default 220).
+- image_shift is [x, y] in pixels (default [0, 20]) to put its feet on the ground.
+- Once "images" is set, colors and accessories are ignored — your pictures are used as is.
+- Transparent background, square is best.
+
+4. How to switch
+----------------------------------------
+1. Drop the whole folder into Documents\小满\皮肤.
+2. Right-click the blob → Settings, pick it in the skin list, it applies immediately.
+3. Or edit Documents\小满\皮肤\当前.txt and write the folder name in it.
+
+5. Canvas reference (for lining up your art)
+----------------------------------------
+The canvas is 170 × 200, the ground is at y = 172, and the body is centered at (85, 142).
+It is drawn at roughly 0.6× on screen, so just draw at this canvas size.

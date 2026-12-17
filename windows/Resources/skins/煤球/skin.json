@@ -1,0 +1,13 @@
+{
+  "name": "煤球",
+  "body": "#4b4753",
+  "body_shade": "#3d3945",
+  "body_edge": "#2e2b36",
+  "leaf": "#81bc77",
+  "leaf_dark": "#5f9c58",
+  "ink": "#ffc978",
+  "cheek": "#c96f6f",
+  "cheek_alpha": 0.42,
+  "ears": "cat",
+  "ear_color": "#f2a0b4"
+}
