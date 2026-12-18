@@ -10,6 +10,17 @@ A tiny thing that lives in a corner of your desktop, and writes down what you di
 
 ---
 
+## 镜像 / Mirrors
+
+两边内容同步，任选一个下载：
+
+| 仓库 | 地址 |
+|---|---|
+| Gitee（主） | https://gitee.com/dongyang-ai/xiaoman |
+| GitHub（镜像） | https://github.com/Honestsheep/xiaoman |
+
+> GitHub 上的发行包文件名是 ASCII 的 `XiaoMan-1.0-…`，Gitee 上是 `小满-1.0-…`，是同一个包。
+
 ## 下载 / Download
 
 去 **[Releases](../../releases/latest)** 拿，按系统选一个：
